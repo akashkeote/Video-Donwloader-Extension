@@ -1,0 +1,212 @@
+/* ============================================= */
+/* FLYNAMIC PREMIUM UI OVERRIDE                  */
+/* ============================================= */
+
+/* Hide premium/pro banners completely */
+#premium_banner,
+[data-i18n="get_premium_description_button"],
+[data-i18n="get_premium_button"],
+.pro-badge,
+[class*="pro-badge"],
+[class*="premium"] {
+  display: none !important;
+}
+
+/* Premium dark theme override */
+:root, :root[theme="dark"], :root[theme="system"], :root[theme="light"] {
+  color-scheme: dark !important;
+  --flynamic-bg: #0c0e1a;
+  --flynamic-surface: #141627;
+  --flynamic-surface-hover: #1a1d35;
+  --flynamic-border: rgba(99, 102, 241, 0.15);
+  --flynamic-accent: #7c3aed;
+  --flynamic-accent-light: #8b5cf6;
+  --flynamic-accent-glow: rgba(124, 58, 237, 0.25);
+  --flynamic-text: #e2e8f0;
+  --flynamic-text-secondary: #94a3b8;
+  --flynamic-success: #22c55e;
+  --flynamic-card-bg: linear-gradient(135deg, #161833 0%, #1a1c3a 100%);
+  --flynamic-btn-gradient: linear-gradient(135deg, #7c3aed 0%, #6366f1 50%, #818cf8 100%);
+  --flynamic-header-gradient: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+}
+
+body {
+  background: var(--flynamic-bg) !important;
+  color: var(--flynamic-text) !important;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: 420px !important;
+}
+
+/* Flynamic Header Branding */
+
+
+/* Override box/card styling */
+.roundedbox {
+  background: var(--flynamic-card-bg) !important;
+  border: 1px solid var(--flynamic-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2), 0 0 20px var(--flynamic-accent-glow) !important;
+  transition: all 0.25s ease !important;
+}
+
+.roundedbox:hover {
+  border-color: rgba(124, 58, 237, 0.35) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 30px var(--flynamic-accent-glow) !important;
+  transform: translateY(-1px);
+}
+
+/* Override theme variables */
+body, :root {
+  --theme-box-bg: #141627 !important;
+  --theme-box-border: rgba(99, 102, 241, 0.15) !important;
+  --theme-box-shadow: rgba(0, 0, 0, 0.3) !important;
+  --theme-control-bg: #1e2044 !important;
+  --theme-control-bg-hover: #262952 !important;
+  --theme-control-border: rgba(99, 102, 241, 0.2) !important;
+  --theme-control-border-focus: #7c3aed !important;
+  --theme-colored-fg: white !important;
+  --theme-dismiss: #64748b !important;
+  --theme-dismiss-hover: #94a3b8 !important;
+  --theme-progressbar-border: #7c3aed !important;
+  --theme-progressbar-bg: #4c1d95 !important;
+  --theme-progressbar-fg: #8b5cf6 !important;
+  --theme-selection: #4c1d95 !important;
+  --theme-outline-focus: #7c3aed !important;
+}
+
+/* Download button - premium gradient */
+button[id*="download"], button[id*="action_download"] {
+  background: var(--flynamic-btn-gradient) !important;
+  border: none !important;
+  border-radius: 10px !important;
+  color: white !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  padding: 8px 20px !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.35) !important;
+  transition: all 0.25s ease !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+}
+
+button[id*="download"]:hover, button[id*="action_download"]:hover {
+  box-shadow: 0 6px 24px rgba(124, 58, 237, 0.5) !important;
+  transform: translateY(-1px) !important;
+  filter: brightness(1.1) !important;
+}
+
+/* All buttons styling */
+button {
+  border-radius: 8px !important;
+  font-family: inherit !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Select dropdowns */
+select, com-native-menu {
+  background: #1e2044 !important;
+  border: 1px solid rgba(99, 102, 241, 0.2) !important;
+  border-radius: 8px !important;
+  color: var(--flynamic-text) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.5);
+}
+
+/* Toolbar at bottom */
+com-toolbar, #toolbar {
+  background: linear-gradient(180deg, #0f1128 0%, #0c0e1a 100%) !important;
+  border-top: 1px solid rgba(99, 102, 241, 0.12) !important;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Toolbar buttons */
+com-toolbar button, #toolbar button {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: 10px !important;
+  color: var(--flynamic-text-secondary) !important;
+  transition: all 0.25s ease !important;
+  padding: 6px 10px !important;
+}
+
+com-toolbar button:hover, #toolbar button:hover {
+  background: rgba(124, 58, 237, 0.12) !important;
+  border-color: rgba(124, 58, 237, 0.25) !important;
+  color: var(--flynamic-accent-light) !important;
+}
+
+/* Video thumbnail area - hide Pro badge */
+.pro-badge, [class*="badge-pro"], [class*="pro_badge"] {
+  display: none !important;
+}
+
+/* Links */
+a, a:visited {
+  color: var(--flynamic-accent-light) !important;
+  text-decoration: none !important;
+}
+a:hover {
+  color: #a78bfa !important;
+  text-decoration: underline !important;
+}
+
+/* Inputs */
+input[type="text"], input[type="search"], input[type="number"], textarea {
+  background: #1a1d3a !important;
+  border: 1px solid rgba(99, 102, 241, 0.2) !important;
+  border-radius: 8px !important;
+  color: var(--flynamic-text) !important;
+  padding: 8px 12px !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--flynamic-accent) !important;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15) !important;
+  outline: none !important;
+}
+
+/* Notifications / no-media state */
+#nomedia {
+  text-align: center !important;
+  color: var(--flynamic-text-secondary) !important;
+  padding: 40px 20px !important;
+}
+
+/* Media card styling */
+com-media {
+  border-radius: 14px !important;
+  overflow: hidden !important;
+}
+
+/* Smooth transitions everywhere */
+* {
+  transition-property: background-color, border-color, color, box-shadow, transform, opacity;
+  transition-duration: 0.2s;
+  transition-timing-function: ease;
+}
+
+/* SVG icons inherit color */
+svg {
+  transition: color 0.2s ease !important;
+}
+
+/* Settings panel */
+com-settings, #settings {
+  background: var(--flynamic-bg) !important;
+}
